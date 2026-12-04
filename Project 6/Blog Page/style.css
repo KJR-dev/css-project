@@ -110,9 +110,8 @@ body {
                         color: #6b7280;
                         line-height: 1.5;
                     }
-                }
 
-                .card-footer {
+                                    .card-footer {
                     display: flex;
                     justify-content: space-between;
                     margin-top: 24px;
@@ -124,11 +123,14 @@ body {
                         color: #111;
                     }
                 }
+                }
+
+
             }
         }
     }
 
-    footer{
+    .site-footer{
         text-align: center;
         font-weight: 700;
     }
